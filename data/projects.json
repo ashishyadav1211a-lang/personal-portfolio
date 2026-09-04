@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Field Notes",
+    "description": "A calm, searchable research journal for turning messy observations into useful patterns.",
+    "tags": ["Product design", "React", "Research"],
+    "url": "#",
+    "featured": true,
+    "accent": "coral"
+  },
+  {
+    "id": 2,
+    "title": "Orbit Finance",
+    "description": "A personal finance dashboard that makes the monthly picture feel clear, not intimidating.",
+    "tags": ["UX strategy", "TypeScript", "Data viz"],
+    "url": "#",
+    "featured": true,
+    "accent": "ochre"
+  },
+  {
+    "id": 3,
+    "title": "Local Loops",
+    "description": "A discovery tool for independent places, built around human recommendations instead of rankings.",
+    "tags": ["Brand identity", "Node.js", "Community"],
+    "url": "#",
+    "featured": false,
+    "accent": "teal"
+  }
+]

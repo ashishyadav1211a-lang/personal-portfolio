@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ava Morgan is a product designer and creative developer making useful things feel human.">
+  <title>Ava Morgan - Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Ava Morgan home"><span>AM</span><strong>ava morgan</strong></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero page-section">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Independent designer + developer</p>
+        <h1 class="reveal reveal-delay-1">Making useful things <em>feel human.</em></h1>
+        <p class="hero-intro reveal reveal-delay-2">I turn complicated ideas into clear, considered digital experiences. Currently exploring the space between product thinking, visual systems, and code.</p>
+        <a class="text-link reveal reveal-delay-3" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art reveal reveal-delay-2" aria-label="Abstract portrait illustration" role="img">
+        <div class="art-sun"></div>
+        <div class="art-frame"><div class="art-face"></div><div class="art-neck"></div><div class="art-shirt"></div></div>
+        <span class="art-note note-top">curious<br>by nature</span>
+        <span class="art-note note-bottom">01 / 04</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Areas of practice">
+      <div class="ticker-track"><span>PRODUCT DESIGN</span><b>✳</b><span>CREATIVE DEVELOPMENT</span><b>✳</b><span>VISUAL SYSTEMS</span><b>✳</b><span>PRODUCT DESIGN</span><b>✳</b><span>CREATIVE DEVELOPMENT</span><b>✳</b></div>
+    </div>
+
+    <section id="work" class="work page-section">
+      <div class="section-heading"><p class="eyebrow">Selected work</p><p class="section-index">(01 — 03)</p></div>
+      <div id="project-grid" class="project-grid" aria-live="polite"><p class="loading">Loading projects...</p></div>
+    </section>
+
+    <section id="about" class="about page-section">
+      <div class="section-heading"><p class="eyebrow">A little context</p><p class="section-index">(02 — 03)</p></div>
+      <div class="about-layout">
+        <h2>I like the part where a fuzzy problem becomes a shared <em>aha.</em></h2>
+        <div class="about-copy"><p>Over the last 7 years, I have worked with early-stage teams and thoughtful organizations to make digital products more useful, more legible, and more distinctly theirs.</p><p>My practice moves between strategy and detail: asking better questions, shaping the story, then building the system that lets the idea hold up in the real world.</p><div class="availability"><span class="status-dot"></span><span>Available for select projects<br><small>Based in London / working worldwide</small></span></div></div>
+      </div>
+      <div class="skills"><span>01 / Product thinking</span><span>02 / Art direction</span><span>03 / Front-end craft</span><span>04 / Prototyping</span></div>
+    </section>
+
+    <section id="contact" class="contact page-section">
+      <div class="section-heading"><p class="eyebrow">Start a conversation</p><p class="section-index">(03 — 03)</p></div>
+      <div class="contact-layout"><div><h2>Have a good<br><em>question?</em></h2><a class="email-link" href="mailto:hello@avamorgan.design">hello@avamorgan.design <span aria-hidden="true">↗</span></a></div>
+        <form id="contact-form" class="contact-form"><label for="name">Your name</label><input id="name" name="name" required placeholder="Jane Smith"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="jane@company.com"><label for="message">A few words</label><textarea id="message" name="message" required rows="3" placeholder="Tell me a little about what you are making..."></textarea><button type="submit">Send message <span aria-hidden="true">↗</span></button><p id="form-status" class="form-status" role="status"></p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© 2026 Ava Morgan</span><span>Made with intention, somewhere on earth.</span><a href="#top">Back to top ↑</a></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

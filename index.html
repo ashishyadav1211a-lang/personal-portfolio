@@ -132,45 +132,172 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <span class="project-tag">Android App</span>
-            <h3>Image to PDF &amp; PDF Utility</h3>
-            <p><strong>Built with:</strong> Kotlin, Jetpack Compose, Firebase</p>
+            <span class="project-tag">Relocation Platform</span>
+            <h3>
+              <button
+                class="project-title-trigger"
+                type="button"
+                data-project-gallery="settlein"
+                aria-haspopup="dialog"
+              >
+                SettleIn – Relocation &amp; Accommodation Platform
+              </button>
+            </h3>
+            <p><strong>Built with:</strong> Kotlin, Jetpack Compose, Firebase Auth, Cloud Firestore</p>
             <p>
-              App to convert images to PDF, merge files, and reduce file sizes with custom compression and drag-to-reorder options.
+              Helping students and first-time migrants discover PGs, hostels, and rentals in a new city. Separate student and property-owner dashboards support property discovery, listing management, and connections between owners and potential tenants.
             </p>
+            <button
+              class="project-gallery-trigger"
+              type="button"
+              data-project-gallery="settlein"
+              aria-haspopup="dialog"
+            >
+              View screenshots &amp; details
+            </button>
             <a href="#contact">Discuss this project</a>
           </article>
 
           <article class="project-card">
+            <span class="project-tag">Android App</span>
+            <h3>
+              <button
+                class="project-title-trigger"
+                type="button"
+                data-project-gallery="image-to-pdf"
+                aria-haspopup="dialog"
+              >
+                Image to PDF &amp; PDF Utility
+              </button>
+            </h3>
+            <p><strong>Built with:</strong> Kotlin, Jetpack Compose, Firebase</p>
+            <p>
+              App to convert images to PDF, merge files, and reduce file sizes with custom compression and drag-to-reorder options.
+            </p>
+            <button
+              class="project-gallery-trigger"
+              type="button"
+              data-project-gallery="image-to-pdf"
+              aria-haspopup="dialog"
+            >
+              View screenshots &amp; details
+            </button>
+            <a class="project-contact-link" href="#contact">Discuss this project</a>
+          </article>
+
+          <article class="project-card">
             <span class="project-tag">Student System</span>
-            <h3>Attendance Student Tracking System</h3>
+            <h3>
+              <button
+                class="project-title-trigger"
+                type="button"
+                data-project-gallery="attendance-tracker"
+                aria-haspopup="dialog"
+              >
+                Attendance Student Tracking System
+              </button>
+            </h3>
             <p><strong>Built with:</strong> Java, XML, Firebase Auth, Cloud Firestore</p>
             <p>
               A teacher-focused attendance management app with student records, reports, daily tracking, and cloud sync.
             </p>
+            <button
+              class="project-gallery-trigger"
+              type="button"
+              data-project-gallery="attendance-tracker"
+              aria-haspopup="dialog"
+            >
+              View screenshots &amp; details
+            </button>
             <a href="#contact">Discuss this project</a>
           </article>
 
           <article class="project-card">
             <span class="project-tag">Game</span>
-            <h3>Interactive Tic-Tac-Toe</h3>
+            <h3>
+              <button
+                class="project-title-trigger"
+                type="button"
+                data-project-gallery="tic-tac-toe"
+                aria-haspopup="dialog"
+              >
+                Interactive Tic-Tac-Toe
+              </button>
+            </h3>
             <p><strong>Built with:</strong> Kotlin, Jetpack Compose</p>
             <p>
               A polished two-player game with smooth interface animation and clean game logic for turn handling and win detection.
             </p>
+            <button
+              class="project-gallery-trigger"
+              type="button"
+              data-project-gallery="tic-tac-toe"
+              aria-haspopup="dialog"
+            >
+              View screenshots &amp; details
+            </button>
             <a href="#contact">Discuss this project</a>
           </article>
 
-          <article class="project-card">
-            <span class="project-tag">Relocation Platform</span>
-            <h3>SettleIn – Relocation &amp; Accommodation Platform</h3>
-            <p><strong>Built with:</strong> Kotlin, Jetpack Compose, Firebase Auth, Cloud Firestore</p>
-            <p>
-              Helping students and first-time migrants discover PGs, hostels, and rentals in a new city. Separate student and property-owner dashboards support property discovery, listing management, and connections between owners and potential tenants.
-            </p>
-            <a href="#contact">Discuss this project</a>
-          </article>
         </div>
+
+        <dialog class="project-dialog" id="project-gallery-dialog" aria-labelledby="project-dialog-title">
+          <div class="project-dialog-content">
+            <header class="project-dialog-header">
+              <div>
+                <p class="eyebrow">Project screenshots</p>
+                <h2 id="project-dialog-title">Image to PDF &amp; PDF Utility</h2>
+              </div>
+              <button class="project-dialog-close" type="button" aria-label="Close project details">
+                &times;
+              </button>
+            </header>
+
+            <div class="project-gallery" aria-label="Project screenshot gallery">
+              <div class="project-gallery-stage">
+                <button class="gallery-arrow gallery-previous" type="button" aria-label="Previous screenshot">
+                  <span aria-hidden="true">&lsaquo;</span>
+                </button>
+                <img
+                  class="project-gallery-image"
+                  id="project-gallery-image"
+                  src="Image/projects/image-to-pdf/home-add-images.jpg"
+                  alt="Add Images screen with Gallery and Camera options"
+                />
+                <p class="project-gallery-hint">
+                  Scroll down for details <span aria-hidden="true">&darr;</span>
+                </p>
+                <button class="gallery-arrow gallery-next" type="button" aria-label="Next screenshot">
+                  <span aria-hidden="true">&rsaquo;</span>
+                </button>
+              </div>
+              <div class="project-gallery-caption" aria-live="polite">
+                <span id="project-gallery-caption">Choose images from the gallery or camera</span>
+                <span id="project-gallery-count">1 / 8</span>
+              </div>
+              <div class="project-gallery-thumbnails" id="project-gallery-thumbnails" aria-label="Choose a screenshot"></div>
+            </div>
+
+            <section class="project-details" aria-labelledby="project-details-heading">
+              <p class="eyebrow" id="project-dialog-category">Android App</p>
+              <h3 id="project-details-heading">About this project</h3>
+              <p id="project-dialog-description">
+                An Android utility for everyday image and PDF tasks. Select images from your gallery or camera,
+                convert them into PDFs, compress image or PDF files, and combine multiple PDFs.
+              </p>
+              <h4>Features</h4>
+              <ul id="project-dialog-features">
+                <li>Convert selected images into a PDF.</li>
+                <li>Compress images and PDFs with file-size controls.</li>
+                <li>Merge multiple PDFs and reorder files before combining.</li>
+                <li>Rename files and adjust PDF page size, orientation, and margins.</li>
+              </ul>
+              <p class="project-built-with">
+                <strong>Built with:</strong> <span id="project-dialog-technologies">Kotlin, Jetpack Compose, Firebase</span>
+              </p>
+            </section>
+          </div>
+        </dialog>
       </section>
 
       <section id="education" class="reveal">
